@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <title>Document</title>
+</head>
+<body >
+  <div class="body">
+      <form class="addPost">
+        <h2>Add New Post</h2>
+        <label for="title">Title</label>
+        <input type="text" placeholder="Post title" id="title">
+        <label for="body">Body</label>
+        <textarea id="body" placeholder="Write your post..."></textarea>
+
+    <label for="selectUser">Select User</label>
+    <select id="selectUser">
+        <option value="">Choose user</option>
+    </select>
+<input type="submit" value="add" class="btn">
+    <!-- <button type="submit" class="submitBtn">Add Post</button> -->
+</form>
+  </div>
+
+    <script src="./assets/js/getData.js"></script>
+    <script src="./assets/js/add-post.js"></script>
+</body>
+</html>
